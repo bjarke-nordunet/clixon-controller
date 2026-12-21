@@ -67,6 +67,7 @@ jobs:
               test-python-mini.sh test-python-service.sh
               test-c-service.sh test-c-editconfig.sh test-c-simulated.sh
               test-template.sh test-service-lock.sh test-device-rpc.sh
+              test-service-order.sh
           - group: nacm-yang-other
             pattern: >-
               test-nacm.sh test-nacm-autocli.sh test-nacm-restconf.sh
